@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(180deg, #0a1128, #000814);
+  color: #e6e9ef;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  background: linear-gradient(135deg, #001f54, #004aad);
+  color: white;
+  padding: 50px 20px;
+}
+
+header h1 {
+  font-size: 2.8rem;
+  margin: 0;
+}
+
+header p {
+  color: #d4e2ff;
+  font-size: 1.1rem;
+}
+
+main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.equipo {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  margin-bottom: 40px;
+  padding: 25px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease;
+}
+
+.equipo:hover {
+  transform: scale(1.02);
+}
+
+.equipo h2 {
+  text-align: center;
+  border-bottom: 2px solid #00bfff;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+.equipo img {
+  display: block;
+  margin: 10px auto;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.extra {
+  margin-top: 15px;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.extra h3 {
+  color: #00bfff;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.extra ul {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+}
+
+.extra ul li {
+  padding: 5px 0;
+  color: #cfd8e6;
+}
+
+/* Colores temáticos */
+.real-madrid h2 { color: #ffffff; }
+.barcelona h2 { color: #a50044; }
+.sevilla h2 { color: #d50000; }
+.valencia h2 { color: #ff7b00; }
+.athletic h2 { color: #c41a1a; }
+.valladolid h2 { color: #8a3ec5; }
+
+footer {
+  text-align: center;
+  background: #001634;
+  padding: 25px;
+  color: #a7b7d4;
+  font-size: 0.9rem;
+}
